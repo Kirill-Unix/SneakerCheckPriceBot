@@ -131,7 +131,7 @@ MIT License. Free to use with attribution.
 
 ## Contacts
 - Author: [Kirill](https://github.com/Kirill-cmd-ops)
-- Telegram: [@SkForbes](https://t.me/SkForbes)
+- Telegram: [@Kirill_nut](https://t.me/SkForbes)
 
 ---
 

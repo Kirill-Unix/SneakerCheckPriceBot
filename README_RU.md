@@ -131,7 +131,7 @@ MIT License. Используйте код свободно, но с указа�
 
 ## Контакты
 - Автор: [Kirill](https://github.com/Kirill-cmd-ops)
-- Telegram: [@SkForbes](https://t.me/SkForbes)
+- Telegram: [@Kirill_nut](https://t.me/SkForbes)
 
 ---
 
