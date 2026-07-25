@@ -131,8 +131,5 @@ MIT License. Free to use with attribution.
 
 ## Contacts
 - Author: [Kirill](https://github.com/Kirill-cmd-ops)
+- Co-Author: [Nikita](https://github.com/Nikita-Pugach)
 - Telegram: [@Kirill_nut](https://t.me/SkForbes)
-
----
-
-> Project uses [aiogram 3.x](https://docs.aiogram.dev/) and Poetry for dependency management.

@@ -131,8 +131,5 @@ MIT License. Используйте код свободно, но с указа�
 
 ## Контакты
 - Автор: [Kirill](https://github.com/Kirill-cmd-ops)
+- Со Автор: [Nikita](https://github.com/Nikita-Pugach)
 - Telegram: [@Kirill_nut](https://t.me/SkForbes)
-
----
-
-> Проект написан с использованием [aiogram 3.x](https://docs.aiogram.dev/) и Poetry для удобного управления зависимостями. 
